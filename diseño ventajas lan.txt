@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-shadow: 0 0 15px #00fff0;
+}
+
+.network-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  width: 80%;
+  max-width: 1000px;
+}
+
+.network {
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.network::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  transform: rotate(45deg);
+  transition: transform 0.5s;
+}
+
+.network:hover::before {
+  transform: rotate(0deg);
+}
+
+.network:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,255,255,0.5);
+}
+
+.network h2 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.network p {
+  font-size: 1rem;
+}
+
+/* Colores por tipo de red */
+.lan { border-top: 4px solid #00ffb3; }
+.wan { border-top: 4px solid #ff4d4d; }
+.man { border-top: 4px solid #ffd700; }
+.wlan { border-top: 4px solid #4d79ff; }
+

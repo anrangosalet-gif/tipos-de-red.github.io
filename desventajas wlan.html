@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desventajas de la Red WLAN</title>
+  <link rel="stylesheet" href="diseño.css">
+  <link rel="shortcut icon" type="image/x-icon" href="icono redes.jpeg">
+  <style>
+    /* --- ESTILOS GENERALES --- */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* --- CONTENEDOR PRINCIPAL --- */
+    .portada {
+      text-align: center;
+      padding: 100px 20px 60px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .portada h1 {
+      font-size: 2.8em;
+      color: #00ffff;
+      text-shadow: 0 0 20px #00ffff;
+      margin-bottom: 40px;
+      animation: aparecer 1.5s ease-in-out;
+    }
+
+    /* --- LISTA DE DESVENTAJAS --- */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto 40px;
+      max-width: 700px;
+    }
+
+    ul li {
+      background-color: rgba(255, 255, 255, 0.1);
+      margin: 15px 0;
+      padding: 15px 25px;
+      border-left: 6px solid #00ffff;
+      border-radius: 8px;
+      font-size: 1.2em;
+      text-align: left;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background-color: rgba(0, 255, 255, 0.2);
+      transform: translateX(10px);
+      box-shadow: 0 0 20px #00ffff;
+    }
+
+    /* --- TEXTO EXTRA --- */
+    p {
+      font-size: 1.1em;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 15px 25px;
+      border-radius: 10px;
+      display: inline-block;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+    }
+
+    /* --- BOTÓN DE REGRESO --- */
+    .boton {
+      display: inline-block;
+      margin-top: 40px;
+      background-color: #00ffff;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+
+    .boton:hover {
+      background-color: white;
+      color: #1e3c72;
+      box-shadow: 0 0 20px #00ffff;
+    }
+
+    /* --- IMAGEN DECORATIVA --- */
+    .imagen-wlan {
+      width: 60%;
+      max-width: 450px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+      margin-bottom: 30px;
+      animation: flotar 4s ease-in-out infinite;
+    }
+
+    /* --- ANIMACIONES --- */
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="portada">
+    <h1>Desventajas de la Red WLAN</h1>
+
+    <img src="wlan 2.png" alt="Desventajas de la Red WLAN" class="imagen-wlan">
+
+    <ul>
+      <li><strong>Seguridad limitada:</strong> las redes inalámbricas son más susceptibles a ataques y accesos no autorizados si no se configuran correctamente.</li>
+      <li><strong>Velocidad variable:</strong> la conexión puede ser más lenta que una red cableada, especialmente en áreas con muchas interferencias.</li>
+      <li><strong>Interferencias:</strong> otros dispositivos electrónicos o redes cercanas pueden afectar la calidad de la señal.</li>
+      <li><strong>Alcance limitado:</strong> la cobertura de la red depende del tipo de router y obstáculos físicos, lo que puede generar zonas muertas.</li>
+      <li><strong>Dependencia de energía:</strong> si el router pierde electricidad, toda la red se cae.</li>
+    </ul>
+
+    <p><strong>Dato:</strong> Aunque la red WLAN es muy conveniente, siempre es importante considerar sus limitaciones de seguridad y alcance para un uso eficiente.</p>
+
+    <br>
+    <a href="index.html" class="boton">⬅ Volver a la portada</a>
+  </div>
+</body>
+</html>
